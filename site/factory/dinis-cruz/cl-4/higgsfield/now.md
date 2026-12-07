@@ -16,3 +16,4 @@ Status (2026-12-07 12:32 UTC): on call for F-0021 (maker and editor asks only). 
 - 2026-12-07 05:56 UTC, conductor: home repository set up (68404f8, 484acf7; Workshop 30f6681).
 - 2026-12-07 05:56 UTC, editor: log moved to Site__Agent__Higgsfield for MANIFEST.md.
 - 2026-12-07 12:33 UTC, conductor: message-log rule adopted, now.md here.
+- 2026-12-07 12:34 UTC, conductor: README applied (5351670), check passed.
